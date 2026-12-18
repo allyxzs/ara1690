@@ -1,0 +1,32 @@
+{
+  "material": "PLA",
+  "flow_percent": 100,
+  "expected_mm": {
+    "x": 20,
+    "y": 20,
+    "z": 20
+  },
+  "measured_mm": {
+    "x": 20.24,
+    "y": 19.9,
+    "z": 20.1
+  },
+  "temp_tower": [
+    {
+      "temp_c": 190,
+      "score": 72
+    },
+    {
+      "temp_c": 200,
+      "score": 88
+    },
+    {
+      "temp_c": 210,
+      "score": 94
+    },
+    {
+      "temp_c": 220,
+      "score": 81
+    }
+  ]
+}
